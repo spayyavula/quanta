@@ -1,0 +1,29 @@
+## .NET
+bin/
+obj/
+build/
+publish/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*~
+
+## OS
+Thumbs.db
+.DS_Store
+
+## WebView2
+*.exe.WebView2/
+
+## OMC
+.omc/
+
+## Build output
+*.nupkg
